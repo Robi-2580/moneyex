@@ -24,6 +24,7 @@ export type Database = {
           spent: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           category_id?: string | null
@@ -64,6 +65,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -102,6 +104,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -142,6 +145,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -178,6 +182,7 @@ export type Database = {
           user_id: string
           wallet_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           category_id?: string | null
@@ -228,6 +233,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           balance?: number
           color?: string
